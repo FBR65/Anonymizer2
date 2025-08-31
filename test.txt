@@ -1,0 +1,45 @@
+Das Erstellen einer Datei mit realistischen, aber fiktiven Daten für einen Anonymisierungstest ist eine gute Idee, um Datenschutzbedenken zu vermeiden. Hier ist eine beispielhafte Struktur, die Sie für Ihre Datei verwenden können, gefüllt mit fiktiven Daten.
+
+### Beispielhafte Datei für den Anonymisierungstest
+
+-----
+
+```
+### Personendaten
+Name: Max Mustermann
+Adresse: Musterstraße 1, 12345 Musterstadt
+Geburtsdatum: 01.01.1980
+E-Mail: max.mustermann@example.com
+Telefonnummer: +49 171 1234567
+
+---
+
+### Organisationen & Orte
+Arbeitgeber: Testfirma GmbH
+Adresse: Beispielallee 10, 54321 Teststadt
+Standort Filiale: Hauptstr. 5, 98765 Probestadt
+
+---
+
+### Finanzdaten
+Bank: Musterbank AG
+IBAN: DE89 3704 0044 0532 0130 00
+BIC: COBADEFXXX
+Kontoauszug (Auszug):
+Datum: 25.08.2025
+Betrag: -50,00 EUR
+Verwendungszweck: Online-Einkauf bei "Fiktiver Shop"
+Datum: 26.08.2025
+Betrag: +1.500,00 EUR
+Verwendungszweck: Gehalt August Testfirma GmbH
+Datum: 27.08.2025
+Betrag: -25,50 EUR
+Verwendungszweck: Supermarkt-Einkauf
+
+---
+
+### Sonstige Daten
+KFZ-Kennzeichen: B-TE 1234
+Personalausweisnummer: 1234567890
+Sozialversicherungsnummer: 98 765432 B 001
+```

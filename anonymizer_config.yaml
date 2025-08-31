@@ -1,0 +1,21 @@
+batch_size: 100
+custom_mappings: {}
+entity_types:
+- person
+- location
+- phone
+- iban
+- email
+- organization
+- date
+- license_plate
+- bank_statement
+output_format: text
+reversible: false
+supported_formats:
+- txt
+- csv
+- pdf
+- docx
+- json
+- xml

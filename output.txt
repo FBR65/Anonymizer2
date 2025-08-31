@@ -1,0 +1,44 @@
+EMAIL2hen, aber fiktiven Daten für einen Anonymisierungstest ist eine gute Idee, um Datenschutzbedenken zu vermeiden. Hier ist eine beispielhafte Struktur, die Sie für Ihre Datei verwenden können, gefüllt mit fiktiven Daten.
+
+### Beispielhafte Datei für den Anonymisierungstest
+
+-----
+
+```
+### Personendaten
+Name: PERS1
+Adresse: ORT3
+Geburtsdatum: DATE6
+E-Mail: EMAIL1
+Telefonnummer: TEL1
+
+---
+
+### Organisationen & Orte
+Arbeitgeber: ORG3
+Adresse: ORT2
+Standort Filiale: ORT1
+
+---
+
+### Finanzdaten
+Bank: ORG2
+IBAN: IBAN1
+BIC: BS5
+Kontoauszug (Auszug):
+Datum: DATE5
+Betrag: BS4
+Verwendungszweck: Online-Einkauf bei "ORG1"
+Datum: DATE4
+Betrag: BS3
+Verwendungszweck: Gehalt August Testfirma GmbH
+Datum: DATE3
+Betrag: BS2
+Verwendungszweck: Supermarkt-Einkauf
+
+---
+
+### Sonstige Daten
+BS1nalausweisnummer: DATE2
+Sozialversicherungsnummer: DATE1
+```

@@ -1,0 +1,97 @@
+# Anonymizer2 Konfigurationsbeispiel
+
+# Grundkonfiguration
+reversible: true
+output_format: "text"
+batch_size: 100
+
+# Zu anonymisierende Entitätstypen
+entity_types:
+  - person
+  - location
+  - phone
+  - iban
+  - email
+  - organization
+  - date
+  - license_plate
+  - bank_statement
+
+# Unterstützte Dateiformate
+supported_formats:
+  - .txt
+  - .csv
+  - .pdf
+  - .docx
+  - .json
+  - .xml
+  - .yaml
+  - .yml
+
+# Batch-Verarbeitungseinstellungen
+batch:
+  max_workers: 4
+  continue_on_error: true
+  generate_report: true
+  file_filter: null
+  exclude_filter: null
+
+# Benutzerdefinierte Entitäts-Mappings
+custom_mappings:
+  person:
+    "Max Müller": "PERS1"
+    "Anna Schmidt": "PERS2"
+    "Thomas Weber": "PERS3"
+  location:
+    "Berlin": "ORT1"
+    "München": "ORT2"
+    "Hamburg": "ORT3"
+  organization:
+    "Google GmbH": "ORG1"
+    "Siemens AG": "ORG2"
+    "Microsoft Corporation": "ORG3"
+
+# Entitäts-Präfixe
+entity_prefixes:
+  person: "PERS"
+  location: "ORT"
+  phone: "TEL"
+  iban: "IBAN"
+  email: "EMAIL"
+  organization: "ORG"
+  date: "DATE"
+  license_plate: "FZ"
+  bank_statement: "BS"
+
+# API-Einstellungen
+api:
+  host: "0.0.0.0"
+  port: 8000
+  debug: false
+  reload: false
+  cors_origins:
+    - "http://localhost:3000"
+    - "http://localhost:8080"
+    - "http://127.0.0.1:3000"
+
+# Logging-Einstellungen
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "anonymizer.log"
+  max_size: "10MB"
+  backup_count: 5
+
+# Performance-Einstellungen
+performance:
+  cache_size: 1000
+  timeout: 30
+  retry_attempts: 3
+  retry_delay: 1
+
+# Sicherheits-Einstellungen
+security:
+  allowed_file_extensions: [".txt", ".csv", ".pdf", ".docx", ".json", ".xml", ".yaml", ".yml"]
+  max_file_size: "100MB"
+  sanitize_input: true
+  validate_output: true
