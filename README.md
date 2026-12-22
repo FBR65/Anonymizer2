@@ -469,4 +469,4 @@ except Exception as e:
 
 ## Lizenz
 
-Dieses Projekt ist unter der AGPLv3-Lizenz lizenziert. Siehe die LICENSE-Datei für weitere Informationen.
+Dieses Projekt ist unter der MIT Lizenz lizenziert. Siehe die LICENSE-Datei für weitere Informationen.
